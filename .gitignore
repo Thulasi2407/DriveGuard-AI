@@ -1,0 +1,13 @@
+<CodeBlock language="text" editable>
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+*.log
+*.db
+*.sqlite
+.DS_Store
+</CodeBlock>
